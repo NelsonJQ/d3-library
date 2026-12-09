@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-09T03:24:12.575Z",
+  "generated_at": "2026-12-09T02:28:28.247Z",
   "languages": [
     "fr",
     "en",
@@ -7,13 +7,13 @@
     "pt"
   ],
   "counts": {
-    "ie_rows": 126,
-    "feedback_rows": 361,
-    "books": 361,
-    "books_with_ie_links": 125,
-    "books_with_resolved_pages": 357,
-    "books_with_multipage_text": 154,
-    "content67_keys": 1017,
+    "ie_rows": 131,
+    "feedback_rows": 371,
+    "books": 371,
+    "books_with_ie_links": 130,
+    "books_with_resolved_pages": 367,
+    "books_with_multipage_text": 156,
+    "content67_keys": 1057,
     "gold_example_feedback_id": 360
   },
   "books": [
@@ -1033,10 +1033,7 @@
         {
           "ie_id": 7,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -3250,10 +3247,7 @@
         {
           "ie_id": 47,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -3763,10 +3757,7 @@
         {
           "ie_id": 62,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -3802,10 +3793,7 @@
         {
           "ie_id": 59,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -3841,10 +3829,7 @@
         {
           "ie_id": 61,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -3910,10 +3895,7 @@
         {
           "ie_id": 63,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -3961,10 +3943,7 @@
         {
           "ie_id": 94,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4000,10 +3979,7 @@
         {
           "ie_id": 64,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4099,10 +4075,7 @@
         {
           "ie_id": 104,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4138,10 +4111,7 @@
         {
           "ie_id": 65,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4593,10 +4563,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": " \\n<text align=\"center\"><b>Le Tarot d'Ecaflip</b></text>\\n\\n[#icon 22:center][#icon 23:center][#icon 24:center][#icon 25:center][#icon 26:center]\\n[#icon 27:center][#icon 28:center][#icon 29:center][#icon 30:center][#icon 31:center]\\n\\nLe Tarot d'Ecaflip est un passif pour les amateurs de hasard : à chaque début de tour, l'Ecaflip <b>pioche une carte</b> et reçoit un effet positif ou négatif.",
-            "en": " \\n<text align=\"center\"><b>Ecaflip's Tarot</b></text>\\n\\n[#icon 22:center][#icon 23:center][#icon 24:center][#icon 25:center][#icon 26:center]\\n[#icon 27:center][#icon 28:center][#icon 29:center][#icon 30:center][#icon 31:center]\\n\\nEcaflip's Tarot is a passive for those who like to play with lady luck: every turn the Ecaflip <b>draws a card</b> and receives a positive or negative effect.",
-            "es": " \\n<text align=\"center\"><b>El Tarot de Zurcarák</b></text>\\n\\n[#icon 22:center][#icon 23:center][#icon 24:center][#icon 25:center][#icon 26:center]\\n[#icon 27:center][#icon 28:center][#icon 29:center][#icon 30:center][#icon 31:center]\\n\\nTarot de Zurcarák es un pasivo para los aficionados a los juegos de azar: en cada inicio de turno, el zurcarák <b>roba una carta</b> y recibe un efecto positivo o negativo.",
-            "pt": " \\n<text align=\"center\"><b>O Tarô do Ecaflip</b></text>\\n\\n[#icon 22:center][#icon 23:center][#icon 24:center][#icon 25:center][#icon 26:center]\\n[#icon 27:center][#icon 28:center][#icon 29:center][#icon 30:center][#icon 31:center]\\n\\nO Tarô do Ecaflip é uma habilidade passiva para quem gosta de arriscar a sorte: a cada início de turno, o Ecaflip <b>retira uma carta</b> e recebe um efeito positivo ou negativo."
+            "fr": "\\n<text align=\"center\"><b>Le Tarot d'Ecaflip</b></text>\\n[#icon 169:center]\\nLe Tarot d'Ecaflip est un passif pour les amateurs de hasard : à chaque début de tour, l'Ecaflip <b>pioche une carte</b> et reçoit un effet positif ou négatif.",
+            "en": "\\n<text align=\"center\"><b>Ecaflip's Tarot</b></text>\\n[#icon 169:center]\\nEcaflip's Tarot is a passive for those who like to play with lady luck: At the start of each turn, the Ecaflip <b>draws a card</b> and receives a positive or negative effect.",
+            "es": "\\n<text align=\"center\"><b>El Tarot de Zurcarák</b></text>\\n[#icon 169:center]\\nEl Tarot de Zurcarák es un pasivo para los aficionados a los juegos de azar: en cada inicio de turno, el zurcarák <b>roba una carta</b> y recibe un efecto positivo o negativo.",
+            "pt": "\\n<text align=\"center\"><b>O Tarô do Ecaflip</b></text>\\n[#icon 169:center]\\nO Tarô do Ecaflip é uma habilidade passiva para quem gosta de arriscar a sorte: a cada início de turno, o Ecaflip <b>compra uma carta</b> e recebe um efeito positivo ou negativo."
           }
         },
         {
@@ -4621,10 +4591,7 @@
         {
           "ie_id": 108,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4696,10 +4663,7 @@
         {
           "ie_id": 95,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4771,10 +4735,7 @@
         {
           "ie_id": 96,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4858,10 +4819,7 @@
         {
           "ie_id": 102,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -4933,10 +4891,7 @@
         {
           "ie_id": 100,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5008,10 +4963,7 @@
         {
           "ie_id": 103,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5107,10 +5059,7 @@
         {
           "ie_id": 101,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5182,10 +5131,7 @@
         {
           "ie_id": 99,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5257,10 +5203,7 @@
         {
           "ie_id": 97,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5356,10 +5299,7 @@
         {
           "ie_id": 98,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5395,10 +5335,7 @@
         {
           "ie_id": 66,
           "visual_id": 86,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5494,10 +5431,7 @@
         {
           "ie_id": 105,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5533,10 +5467,7 @@
         {
           "ie_id": 67,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5614,10 +5545,7 @@
         {
           "ie_id": 71,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5653,10 +5581,7 @@
         {
           "ie_id": 72,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5692,10 +5617,7 @@
         {
           "ie_id": 69,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5731,10 +5653,7 @@
         {
           "ie_id": 70,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -5860,10 +5779,7 @@
         {
           "ie_id": 106,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7039,10 +6955,7 @@
         {
           "ie_id": 73,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7078,10 +6991,7 @@
         {
           "ie_id": 74,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7117,10 +7027,7 @@
         {
           "ie_id": 75,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7156,10 +7063,7 @@
         {
           "ie_id": 76,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7195,10 +7099,7 @@
         {
           "ie_id": 77,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7234,10 +7135,7 @@
         {
           "ie_id": 78,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7273,10 +7171,7 @@
         {
           "ie_id": 79,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7371,6 +7266,36 @@
       "ie_refs": []
     },
     {
+      "feedback_id": 219,
+      "kind": 5,
+      "title_by_lang": {
+        "fr": "Partie haute",
+        "en": "Top####Bottom",
+        "es": "Parte alta####Parte baja",
+        "pt": "Parte superior####Parte inferior"
+      },
+      "pages": [
+        {
+          "id": 396,
+          "order": 0,
+          "template": 2,
+          "image_id": 111,
+          "text_by_lang": {
+            "fr": "Partie haute\\n####\\nPartie basse",
+            "en": "Top####Bottom",
+            "es": "Parte alta####Parte baja",
+            "pt": "Parte superior####Parte inferior"
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 0,
+      "ie_refs": []
+    },
+    {
       "feedback_id": 221,
       "kind": 5,
       "title_by_lang": {
@@ -7402,10 +7327,7 @@
         {
           "ie_id": 80,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7471,10 +7393,7 @@
         {
           "ie_id": 81,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -7510,10 +7429,7 @@
         {
           "ie_id": 82,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -8149,10 +8065,7 @@
         {
           "ie_id": 107,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -8218,10 +8131,7 @@
         {
           "ie_id": 83,
           "visual_id": 203,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -8257,10 +8167,7 @@
         {
           "ie_id": 84,
           "visual_id": 203,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -8268,10 +8175,10 @@
       "feedback_id": 250,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Journal de bord du Tire Anis",
-        "en": "Tyr Anis Logbook",
-        "es": "Cuaderno de bitácora del Tyra Nis",
-        "pt": "Diário de Bordo do Tirã Nico"
+        "fr": "Background 250",
+        "en": "Background 250",
+        "es": "Background 250",
+        "pt": "Background 250"
       },
       "pages": [
         {
@@ -8280,10 +8187,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -8360,8 +8267,8 @@
         }
       ],
       "page_count": 7,
-      "resolved_page_count": 6,
-      "unresolved_page_count": 1,
+      "resolved_page_count": 7,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -8754,10 +8661,10 @@
       "feedback_id": 257,
       "kind": 3,
       "title_by_lang": {
-        "fr": "En quête d'immortalité",
-        "en": "In Search of Immortality",
-        "es": "En busca de la inmortalidad",
-        "pt": "À Procura da Imortalidade"
+        "fr": "Background 257",
+        "en": "Background 257",
+        "es": "Background 257",
+        "pt": "Background 257"
       },
       "pages": [
         {
@@ -8766,10 +8673,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -8846,8 +8753,8 @@
         }
       ],
       "page_count": 7,
-      "resolved_page_count": 6,
-      "unresolved_page_count": 1,
+      "resolved_page_count": 7,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -8856,10 +8763,10 @@
       "feedback_id": 258,
       "kind": 3,
       "title_by_lang": {
-        "fr": "En quête d'immortalité",
-        "en": "In Search of Immortality",
-        "es": "En busca de la inmortalidad",
-        "pt": "À Procura da Imortalidade"
+        "fr": "Background 258",
+        "en": "Background 258",
+        "es": "Background 258",
+        "pt": "Background 258"
       },
       "pages": [
         {
@@ -8868,10 +8775,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -8960,8 +8867,8 @@
         }
       ],
       "page_count": 8,
-      "resolved_page_count": 7,
-      "unresolved_page_count": 1,
+      "resolved_page_count": 8,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -9396,10 +9303,10 @@
       "feedback_id": 262,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Moi, Missiz Frizz",
-        "en": "Me, Missiz Freezz",
-        "es": "Yo, Mizz Frizz",
-        "pt": "Eu, Missiz Frizz"
+        "fr": "Background 262",
+        "en": "Background 262",
+        "es": "Background 262",
+        "pt": "Background 262"
       },
       "pages": [
         {
@@ -9408,10 +9315,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9512,8 +9419,8 @@
         }
       ],
       "page_count": 9,
-      "resolved_page_count": 8,
-      "unresolved_page_count": 1,
+      "resolved_page_count": 9,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -9522,10 +9429,10 @@
       "feedback_id": 263,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Mémoires d'une tête brûlée",
-        "en": "Memoirs of a Hothead",
-        "es": "Crónica de una quemadura anunciada",
-        "pt": "Memórias de Um Estourado"
+        "fr": "Background 263",
+        "en": "Background 263",
+        "es": "Background 263",
+        "pt": "Background 263"
       },
       "pages": [
         {
@@ -9534,10 +9441,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9602,8 +9509,8 @@
         }
       ],
       "page_count": 6,
-      "resolved_page_count": 5,
-      "unresolved_page_count": 1,
+      "resolved_page_count": 6,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -9612,10 +9519,10 @@
       "feedback_id": 264,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Registre du concours agricole",
-        "en": "Details of the Agricultural Competition",
-        "es": "Registro del concurso agrícola",
-        "pt": "Detalhes da Competição Agrícola"
+        "fr": "Background 264",
+        "en": "Background 264",
+        "es": "Background 264",
+        "pt": "Background 264"
       },
       "pages": [
         {
@@ -9624,10 +9531,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9639,7 +9546,7 @@
             "fr": "\\n\\n<text align=\"center\"><b>Registre du concours agricole</b>\\nVolume I\\n\\npar\\nHugo Frais</text>\\n",
             "en": "\\n\\n<text align=\"center\"><b>Details of the Agricultural Competition</b>\\nVolume I\\n\\nby\\nHugo Frost</text>",
             "es": "\\n\\n<text align=\"center\"><b>Registro del concurso agrícola</b>\\nVolumen I\\n\\npor\\nCaetano Ventiscoso</text>",
-            "pt": "\\n\\n<text align=\"center\"><b>Detalhes da Competição Agrícola</b>\\nVolume I\\n\\nde\\nUgo Neves</text>"
+            "pt": "\\n\\n<text align=\"center\"><b>Detalhes da Competição Agrícola</b>\\nVolume I\\n\\npor\\nCaetano Ventoso</text>"
           }
         },
         {
@@ -9648,10 +9555,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9740,8 +9647,8 @@
         }
       ],
       "page_count": 10,
-      "resolved_page_count": 8,
-      "unresolved_page_count": 2,
+      "resolved_page_count": 10,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -9750,10 +9657,10 @@
       "feedback_id": 265,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Registre du concours agricole",
-        "en": "Details of the Agricultural Competition",
-        "es": "Registro del concurso agrícola",
-        "pt": "Detalhes da Competição Agrícola"
+        "fr": "Background 265",
+        "en": "Background 265",
+        "es": "Background 265",
+        "pt": "Background 265"
       },
       "pages": [
         {
@@ -9762,10 +9669,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9786,10 +9693,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9878,8 +9785,8 @@
         }
       ],
       "page_count": 10,
-      "resolved_page_count": 8,
-      "unresolved_page_count": 2,
+      "resolved_page_count": 10,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -9888,10 +9795,10 @@
       "feedback_id": 266,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Registre du concours agricole",
-        "en": "Details of the Agricultural Competition",
-        "es": "Registro del concurso agrícola",
-        "pt": "Detalhes da Competição Agrícola"
+        "fr": "Background 266",
+        "en": "Background 266",
+        "es": "Background 266",
+        "pt": "Background 266"
       },
       "pages": [
         {
@@ -9900,10 +9807,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -9924,10 +9831,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -10016,8 +9923,8 @@
         }
       ],
       "page_count": 10,
-      "resolved_page_count": 8,
-      "unresolved_page_count": 2,
+      "resolved_page_count": 10,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -10026,10 +9933,10 @@
       "feedback_id": 267,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Registre du concours agricole",
-        "en": "Details of the Agricultural Competition",
-        "es": "Registro del concurso agrícola",
-        "pt": "Detalhes da Competição Agrícola"
+        "fr": "Background 267",
+        "en": "Background 267",
+        "es": "Background 267",
+        "pt": "Background 267"
       },
       "pages": [
         {
@@ -10038,10 +9945,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -10062,10 +9969,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -10154,8 +10061,8 @@
         }
       ],
       "page_count": 10,
-      "resolved_page_count": 8,
-      "unresolved_page_count": 2,
+      "resolved_page_count": 10,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -10164,10 +10071,10 @@
       "feedback_id": 268,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Registre du concours agricole",
-        "en": "Details of the Agricultural Competition",
-        "es": "Registro del concurso agrícola",
-        "pt": "Detalhes da Competição Agrícola"
+        "fr": "Background 268",
+        "en": "Background 268",
+        "es": "Background 268",
+        "pt": "Background 268"
       },
       "pages": [
         {
@@ -10176,10 +10083,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -10200,10 +10107,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -10272,10 +10179,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -10292,8 +10199,8 @@
         }
       ],
       "page_count": 10,
-      "resolved_page_count": 7,
-      "unresolved_page_count": 3,
+      "resolved_page_count": 10,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -10456,10 +10363,7 @@
         {
           "ie_id": 85,
           "visual_id": 203,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -10507,10 +10411,7 @@
         {
           "ie_id": 91,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -10719,7 +10620,7 @@
             "fr": " \\n \\nContrairement à son habitude il semblait très sûr de lui, et pour cause : apparemment un autre roublard des mers répondant au nom de Reks l'avait contacté, et lui avait assuré qu'il l'aiderait à remporter la partie. Tout ce que Skoumounir avait à faire était d'apporter la mise de départ.\\nLe voyant venir à deux kamamètres comme le groin au milieu de la face d'un marcassinet, ma main se referma instinctivement sur mes Kamas.\\nMais, à grand renfort de souvenirs de jeunesse et de longues rasades de lait de bambou au rhum, il finit par me faire desserrer les cordons de ma bourse.\\n\\n[...]",
             "en": " \\n \\nHe seemed to be unusually sure of himself, and for a good reason: Apparently, another sea rogue answering to the name of Wrex had contacted him and promised to help him win the game. All that Unlucky Lukaneer had to do was bring the buy-in.\\nSeeing him coming from two kamiles away, like the snout in the middle of a Lousy Pig's face, my hand instinctively formed a fist around my kamas.\\nBut, with the help of reminiscing about past escapades and copious amounts of Rhumboo Milk, he eventually managed to get me to loosen my purse strings.\\n\\n[...]",
             "es": " \\n \\nContrariamente a como suele ser, parecía muy seguro de sí mismo, y con razón: al parecer, otro tymador de los mares, de nombre Rex, se había puesto en contacto con él y le había asegurado que le ayudaría a ganar la partida. Todo lo que Gafe tenía que hacer era la apuesta inicial.\\nAl verlo venir a lo lejos como el hocico en la cara de un jabatillo, mi mano se cerró instintivamente resguardando los kamas.\\nAl final, ayudado por los recuerdos de juventud y los muchos vasos llenos de leche de bambú y ron, acabó consiguiendo que aflojara los cordones de mi bolsa.\\n\\n[...]",
-            "pt": " \\n \\nEle parecia estar estranhamente seguro de si mesmo e por uma boa razão: parece que outro Ladino dos mares, atendendo pelo nome de Caco, havia entrado em contato com ele e prometido ajudá-lo a vencer o jogo. Tudo o que Azaraneiro tinha que fazer era trazer a aposta inicial.\\nPercebendo as intenções dele, tão evidentes quanto o focinho no meio da cara de um Kid Porquito, minha mão instintivamente se fechou sobre os meus kamas.\\nMas, incitando-me a recordar a época da minha juventude e me oferecendo quantidades enormes de Leite de Bambu ao rum, ele acabou conseguindo me fazer afrouxar as cordas da minha bolsa.\\n\\n[...]"
+            "pt": "Ele parecia estar estranhamente seguro de si mesmo e por uma boa razão: parece que outro Ladino dos mares, atendendo pelo nome de Caco, havia entrado em contato com ele e prometido ajudá-lo a vencer o jogo. Tudo o que Azaraneiro tinha que fazer era trazer a aposta inicial.\\nPercebendo as intenções dele, tão evidentes quanto o focinho no meio da cara de um Kid Porquito, minha mão instintivamente se fechou sobre os meus kamas.\\nMas, incitando-me a recordar a época da minha juventude e me oferecendo quantidades enormes de Leite de Bambu ao rum, ele acabou conseguindo me fazer afrouxar as cordas da minha bolsa.\\n\\n[...]"
           }
         },
         {
@@ -11070,10 +10971,10 @@
       "feedback_id": 278,
       "kind": 3,
       "title_by_lang": {
-        "fr": "En quête d'immortalité",
-        "en": "In Search of Immortality",
-        "es": "En busca de la inmortalidad",
-        "pt": "À Procura da Imortalidade"
+        "fr": "Background 278",
+        "en": "Background 278",
+        "es": "Background 278",
+        "pt": "Background 278"
       },
       "pages": [
         {
@@ -11082,10 +10983,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -11162,8 +11063,8 @@
         }
       ],
       "page_count": 7,
-      "resolved_page_count": 6,
-      "unresolved_page_count": 1,
+      "resolved_page_count": 7,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -11398,10 +11299,7 @@
         {
           "ie_id": 86,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -11437,10 +11335,7 @@
         {
           "ie_id": 87,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -11476,10 +11371,7 @@
         {
           "ie_id": 88,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -11515,10 +11407,7 @@
         {
           "ie_id": 89,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -11554,10 +11443,7 @@
         {
           "ie_id": 90,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -11971,10 +11857,7 @@
         {
           "ie_id": 92,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -12394,10 +12277,7 @@
         {
           "ie_id": 109,
           "visual_id": 203,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -12823,10 +12703,7 @@
         {
           "ie_id": 112,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -12946,10 +12823,7 @@
         {
           "ie_id": 110,
           "visual_id": 66,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -13002,7 +12876,7 @@
             "fr": " \\n \\n \\n [...] et on évalue que dès l'an -5990, le commerce d'arme commence sur le Monde des Dix, par nos ancêtre les plus primitifs, à la suite de la création supposée du premier Kamas par le dieu Enutrof : la Fabrikamation.\\n\\nLes premiers échanges continuaient tout de même semble-t'il à se constituer partiellement de troc, échangeant indifférement Kamas, bouftous sauvages tout juste domestiqués, pioulettes dentelées et autres chachas à dents de sabre contre des objets ou armes forgés et manufacturés. [...]\\n\\n\\n<i>(le texte se poursuit longuement sur différentes spéculations relatives aux méthodes de forge durant l'Âge Primitif)</i>",
             "en": " \\n \\n \\n [...] and it's estimated that, in the year -5990, arms trading began in the World of Ten with our most primitive ancestors, immediately following the creation of the very first kama by the god Enutrof: the Fabrikamation.\\n\\nIt appears the first trades still involved some bartering, though, as kamas, barely domesticated gobballs, sharp-beaked pink piwis, and saber-toothed bow meows were all traded for forged and manufactured weapons. [...]\\n\\n\\n<i>(The text goes on at length about several forging methods likely to have been used in the Primitive Age.)</i>",
             "es": " \\n \\n \\n [...] y se evalúa que desde el año -5990, el comercio de armas comienza en el Mundo de los Diez, por parte de nuestros ancestros más primitivos, después de que el dios Anutrof creara el primer kama: la Fabrikamación.\\n\\nParece ser que los primeros intercambios seguían constituyéndose parcialmente de trueques: se intercambiaban indiferentemente kamas, jalatós salvajes y domesticados, piolinas picudas y miaumiaus con dientes de sable, a cambio de objetos o armas forjadas y manufacturadas. [...]\\n\\n\\n<i>(el texto continúa con diferentes especulaciones sobre los métodos de forja durante la Edad Primitiva)</i>",
-            "pt": " \\n \\n \\n [...] e estima-se que, no ano de -5990, o comércio de armas se iniciou no Mundo dos Dez pelas mãos de nossos mais primitivos ancestrais, imediatamente após a criação do primeiro kama pelo deus Enutrof: a Fabrikamação.\\n\\nApesar disso, parece que parte das primeiras negociações continuaram sendo  trocas, permutando em igual medida kamas, Papatudos Selvagens mal domesticados, Piuletas com dentes e Miaws dente-de-sabre em troca de itens ou armas forjados e manufaturados. [...]\\n\\n\\n<i>(o texto continua com longas especulações sobre os vários métodos de forja na Era Primitiva)</i>"
+            "pt": " [...] e estima-se que, no ano de -5990, o comércio de armas se iniciou no Mundo dos Dez pelas mãos de nossos mais primitivos ancestrais, imediatamente após a criação do primeiro kama pelo deus Enutrof: a Fabrikamação.\\n\\nApesar disso, parece que parte das primeiras negociações continuaram sendo  trocas, permutando em igual medida kamas, Papatudos Selvagens mal domesticados, Piuletas com dentes e Miaws dente-de-sabre em troca de itens ou armas forjados e manufaturados. [...]\\n\\n\\n<i>(o texto continua com longas especulações sobre os vários métodos de forja na Era Primitiva)</i>"
           }
         }
       ],
@@ -13213,10 +13087,7 @@
         {
           "ie_id": 113,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -13287,7 +13158,7 @@
             "fr": " \\nENTREE 14\\n\\nQue dire... Mon plan a dans un sens parfaitement réussi, et totalement échoué. Je m'explique :\\nd'un côté, il y a bien des lois internationales stipulant que l'on est dispensé de payer des taxes lorsque l'on sort des eaux territoriales, à une certaine distance des côtes d'une nation. Me voilà donc bien libéré des futurs impôts.\\nDe l'autre, une fois l'effet de mode passé, mes clients se sont lassés des longs trajets pour rejoindre le navire, surtout pour de simples parties de cartes. Ma clientèle fond comme un neige au soleil.\\nIl va falloir que je trouve des activités exceptionnelles pour que les joueurs reviennent à bord dépenser leurs Kamas !\\n\\nEn attendant, je vais faire quelques contrats de transport, histoire de ne pas avoir à payer l'équipage avec des Kamas sortant de ma poche.",
             "en": " \\nENTRY 14\\n\\nWhat to say... My plan both worked perfectly, and failed miserably. I'll explain:\\non the one hand, there are international laws saying that you don't have to pay taxes when you're out of territorial waters, a certain distance from a nation's shores. So I'm free from future taxes.\\nOn the other hand, once the novelty wore off, my clients got tired of the long trips to get to my boat, especially for a simple game of cards. I'm out of clients.\\nI have to find some exceptional activities so players will come back and spend their kamas!\\n\\nUntil then, I'll take on some shipping gigs so I don't have to dig into my own pockets to pay the crew.",
             "es": " \\nENTRADA 14:\\n\\nQué puedo decir... En cierto modo, mi plan ha sido un éxito rotundo y un perfecto fracaso al mismo tiempo. Me explico.\\nPor un lado, existen leyes internacionales que reconocen la exoneración de impuestos cuando se abandonan las aguas territoriales de una nación, es decir, cuando se está a cierta distancia de sus costas. Así que no tendré que pagar impuestos en el futuro.\\nPor otro lado, una vez que hubo pasado el efecto que siempre provoca la novedad, mis clientes se cansaron de los largos viajes para poder llegar al barco, y todo por unas simples partidas de cartas. El número de clientes no deja de caer en picado.\\nTendré que impulsar nuevas actividades, más excepcionales, para que los jugadores vuelvan a bordo a gastar sus kamas.\\n\\nMientras tanto, voy a conseguir algunos contratos de transporte, así no tendré que pagar a la tripulación con kamas que salgan de mi propio bolsillo.",
-            "pt": " \\nREGISTRO 14\\n\\nO que dizer... Meu plano foi ao mesmo tempo um sucesso e um fracasso total. Vou explicar:\\nde um lado, há leis internacionais que estipulam que um indivíduo fica dispensado de pagar impostos quando sai das águas territoriais e fica a uma certa distância do litoral de uma nação. Sendo assim, estou liberado do fisco.\\nDe outro, uma vez que o efeito de moda passou, meus clientes se cansaram dos longos trajetos até o navio só para jogarem simples partidas de cartas. Minha clientela está minguando feito picolé no deserto.\\nVou precisar inventar atividades extraordinárias para que os jogadores voltem e gastem kamas a bordo!\\n\\nEnquanto isso, vou assinar alguns contratos de frete para não ter de pagar a tripulação com kamas do meu próprio bolso."
+            "pt": "REGISTRO 14\\n\\nO que dizer... Meu plano foi ao mesmo tempo um sucesso e um fracasso total. Vou explicar:\\nde um lado, há leis internacionais que estipulam que um indivíduo fica dispensado de pagar impostos quando sai das águas territoriais e fica a uma certa distância do litoral de uma nação. Sendo assim, estou liberado do fisco.\\nDe outro, uma vez que o efeito de moda passou, meus clientes se cansaram dos longos trajetos até o navio só para jogarem simples partidas de cartas. Minha clientela está minguando feito picolé no deserto.\\nVou precisar inventar atividades extraordinárias para que os jogadores voltem e gastem kamas a bordo!\\n\\nEnquanto isso, vou assinar alguns contratos de frete para não ter de pagar a tripulação com kamas do meu próprio bolso."
           }
         },
         {
@@ -13612,10 +13483,7 @@
         {
           "ie_id": 114,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -13681,10 +13549,7 @@
         {
           "ie_id": 115,
           "visual_id": 203,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -13912,10 +13777,7 @@
         {
           "ie_id": 118,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -13951,10 +13813,7 @@
         {
           "ie_id": 119,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -13990,10 +13849,7 @@
         {
           "ie_id": 120,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -14029,10 +13885,7 @@
         {
           "ie_id": 121,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -14068,10 +13921,7 @@
         {
           "ie_id": 122,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -14203,10 +14053,7 @@
         {
           "ie_id": 123,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -14242,10 +14089,7 @@
         {
           "ie_id": 124,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -14256,7 +14100,7 @@
         "fr": "Archives du peuple Eliatrope",
         "en": "Archives of the Eliatrope People",
         "es": "Archivos del pueblo selatrop",
-        "pt": "Nascidos sob o signo de Dragão-marinho:"
+        "pt": "Background 357"
       },
       "pages": [
         {
@@ -14341,10 +14185,7 @@
         {
           "ie_id": 125,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -14472,10 +14313,10 @@
       "feedback_id": 360,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Encyclopédie des six Dofus Primordiaux",
-        "en": "Encyclopedia of the six Primordial Dofus",
-        "es": "Enciclopedia de los seis dofus primordiales",
-        "pt": "Enciclopédia dos seis Dofus Primordiais"
+        "fr": "Background 360",
+        "en": "Background 360",
+        "es": "Background 360",
+        "pt": "Background 360"
       },
       "pages": [
         {
@@ -14484,10 +14325,10 @@
           "template": 3,
           "image_id": 54,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14540,9 +14381,9 @@
         }
       ],
       "page_count": 5,
-      "resolved_page_count": 4,
-      "unresolved_page_count": 1,
-      "has_image_only_cover": true,
+      "resolved_page_count": 5,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
     },
@@ -14700,10 +14541,10 @@
       "feedback_id": 364,
       "kind": 3,
       "title_by_lang": {
-        "fr": "(...)",
-        "en": "(...)",
-        "es": "(...)",
-        "pt": "(...)"
+        "fr": "Background 364",
+        "en": "Background 364",
+        "es": "Background 364",
+        "pt": "Background 364"
       },
       "pages": [
         {
@@ -14712,10 +14553,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14736,10 +14577,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14760,10 +14601,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14772,10 +14613,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14784,10 +14625,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14796,10 +14637,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14832,10 +14673,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14844,10 +14685,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14856,10 +14697,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "(...)",
-            "en": "(...)",
-            "es": "(...)",
-            "pt": "(...)"
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14886,10 +14727,10 @@
       "feedback_id": 365,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Les Rencontres du Monde des Douze !",
-        "en": "The World of Twelve Matchmakers",
-        "es": "Los encuentros del Mundo de los Doce",
-        "pt": "Os Encontros do Mundo dos Doze!"
+        "fr": "Background 365",
+        "en": "Background 365",
+        "es": "Background 365",
+        "pt": "Background 365"
       },
       "pages": [
         {
@@ -14898,10 +14739,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14913,7 +14754,7 @@
             "fr": "\\n\\n<text align=\"center\"><b>Les Rencontres du Monde des Douze !</b></text>\\n\\nVous recherchez l'âme soeur, mais pas moyen de la trouver ? Ne vous en faites pas !\\nLes Recontres du Monde des Douze vous permettront de trouver votre dulciné(e) !\\n\\nPour ce faire, il vous suffit de remplir le formulaire ci-joint avec les informations demandées, et nous vous mettrons en relation avec d'autres profils qui concordent.\\n\\nNous organisons ensuite des rencontres entre les profils afin que vous puissiez faire plus ample connaissance, et, qui sait, peut être trouver votre moitié !\\n\\n\\n(écrit en tout petit en bas de la feuille)\\nPour les participants masculins, 100 Kamas seront à ajouter à l'enveloppe contenant le profil.",
             "en": "\\n\\n<text align=\"center\"><b>The World of Twelve Matchmakers</b></text>\\n\\nLooking for your soulmate, but no idea where to start? Don't worry!\\nWith the World of Twelve Matchmakers, you'll find your sweetheart in no time!\\n\\nJust fill out the attached form with the requested details, and we'll connect you with other profiles that match yours.\\n\\nThen, we'll set up meetings between profiles so you can get to know each other better... and maybe even find your better half!\\n\\n\\n(written in tiny print at the bottom of the page)\\nMale participants, please enclose 100 kamas when submitting your profile.",
             "es": "\\n\\n<text align=\"center\"><b>Los encuentros del Mundo de los Doce</b></text>\\n\\n¿Buscas tu alma gemela y no hay forma de dar con ella? ¡No te preocupes!\\nLos encuentros del Mundo de los Doce te permitirán encontrar a tu media naranja.\\n\\nPara ello, basta con que rellenes el formulario adjunto con todos los datos necesarios y nosotros nos ocupamos de encontrar un perfil que encaje con el tuyo.\\n\\nDespués organizamos encuentros para que los candidatos se conozcan más a fondo y, tal vez, encuentren el amor.\\n\\n\\n(escrito en letra muy pequeña en la parte inferior de la hoja)\\nLos candidatos masculinos deberán incluir 100 kamas en el sobre con la información sobre su perfil.",
-            "pt": "\\n\\n<text align=\"center\"><b>Os Encontros do Mundo dos Doze!</b></text>\\n\\nVocê busca a sua alma gêmea, mas não sabe como encontrar? Não se preocupe!\\nOs Encontros do Mundo dos Doze vão ajudar você a encontrar a sua outra metade!\\n\\nPara isso, basta preencher este formulário com as informações necessárias, e nós colocaremos você em contato com outros perfis que combinem com a sua personalidade.\\n\\nEm seguida, nós também organizaremos encontros entre os perfis para que vocês possam se conhecer e quem sabe descobrir a sua cara-metade.\\n\\n\\n(escrito em letras miúdas no canto do papel)\\nPara os participantes masculinos, 100 kamas devem ser adicionados no envelope que contém o perfil."
+            "pt": "<text align=\"center\"><b>Os Encontros do Mundo dos Doze!</b></text>\\n\\nVocê busca a sua alma gêmea, mas não sabe como encontrar? Pode deixar!\\nOs Encontros do Mundo dos Doze vão ajudar você a encontrar a sua outra metade!\\n\\nPara isso, basta preencher este formulário com as informações necessárias, e nós colocaremos você em contato com outros perfis que combinem com a sua personalidade.\\n\\nEm seguida, nós também organizaremos encontros entre os perfis para que vocês possam se conhecer e quem sabe descobrir a sua cara-metade.\\n\\n\\n(escrito em letras miúdas no canto do papel)\\nPara os participantes masculinos, 100 kamas devem ser adicionados no envelope que contém o perfil."
           }
         },
         {
@@ -14922,10 +14763,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14946,10 +14787,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14970,10 +14811,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -14994,10 +14835,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -15018,10 +14859,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -15030,16 +14871,16 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": "\\n\\n\\n\\n\\n\\n\\n(l'image semble avoir été décollée...)\\n\\n\\n\\n\\n\\n\\n\\n<b>Nom :</b> Faf l'Horloge\\n<b>Âge :</b> 254000000000 nanosecondes\\n<b>Métier :</b> embaumeur\\n<b>Hobbies :</b> la transe, tatouer les gens avec l'aiguille du temps, la photographie\\n<b>Aime :</b> la musique, dessiner des ronds parfaits, l'architecture\\n<b>N'aime pas :</b> les prisons, les personnes en retard, avoir l'impression de perdre son temps\\n<b>Orientation :</b> 9h",
-            "en": "\\n\\n\\n\\n\\n\\n\\n(looks like the picture was ripped off...)\\n\\n\\n\\n\\n\\n\\n\\n<b>Name:</b> Faff O'Klock\\n<b>Age:</b> 254,000,000,000 nanoseconds\\n<b>Profession:</b> embalmer\\n<b>Hobbies:</b> trance, holding back the hands of time, photography\\n<b>Likes:</b> music, drawing perfect circles, architecture\\n<b>Dislikes:</b> prisons, people who show up late, wasting time\\n<b>Looking for:</b> early risers",
-            "es": "\\n\\n\\n\\n\\n\\n\\n(parece que han despegado la imagen...)\\n\\n\\n\\n\\n\\n\\n\\n<b>Nombre:</b> Faf el Reloj\\n<b>Edad:</b> 254 000 000 000 nanosegundos\\n<b>Oficio:</b> embalsamador\\n<b>Aficiones:</b> el trance, tatuar a la gente con la aguja del tiempo, la fotografía\\n<b>Le gusta:</b> la música, dibujar círculos perfectos, la arquitectura\\n<b>No le gusta:</b> las prisiones, las personas que llegan tarde, tener la sensación de perder el tiempo\\n<b>Orientación:</b> 9 h",
-            "pt": "\\n\\n\\n\\n\\n\\n\\n(a imagem parece ter sido descolada...)\\n\\n\\n\\n\\n\\n\\n\\n<b>Nome:</b> Certinho, o Relógio\\n<b>Idade:</b> 254.000.000.000 nanossegundos\\n<b>Profissão:</b> embalsamador\\n<b>Hobbies:</b> hipnose, tatuar as pessoas com o ponteiro do relógio, fotografia\\n<b>Adora:</b> música, desenhar círculos perfeitos, arquitetura\\n<b>Odeia:</b> prisões, pessoas atrasadas, ter a impressão de estar perdendo tempo\\n<b>Orientação:</b> 9h"
+            "fr": "\\n\\n\\n\\n\\n\\n(l'image semble avoir été décollée...)\\n\\n\\n\\n\\n\\n\\n<b>Nom :</b> Faf l'Horloge\\n<b>Âge :</b> 254000000000 nanosecondes\\n<b>Métier :</b> embaumeur\\n<b>Hobbies :</b> la transe, tatouer les gens avec l'aiguille du temps, la photographie\\n<b>Aime :</b> la musique, dessiner des ronds parfaits, l'architecture\\n<b>N'aime pas :</b> les prisons, les personnes en retard, avoir l'impression de perdre son temps\\n<b>Orientation :</b> 9h",
+            "en": "\\n\\n\\n\\n\\n\\n(Looks like the picture was ripped off...)\\n\\n\\n\\n\\n\\n\\n<b>Name:</b> Faff O'Klock\\n<b>Age:</b> 254,000,000,000 nanoseconds\\n<b>Profession:</b> embalmer\\n<b>Hobbies:</b> trance, holding back the hands of time, photography\\n<b>Likes:</b> music, drawing perfect circles, architecture\\n<b>Dislikes:</b> prisons, people who show up late, wasting time\\n<b>Looking for:</b> early birds",
+            "es": "\\n\\n\\n\\n\\n\\n(parece que han despegado la imagen...)\\n\\n\\n\\n\\n\\n\\n<b>Nombre:</b> Faf el Reloj\\n<b>Edad:</b> 254 000 000 000 nanosegundos\\n<b>Oficio:</b> embalsamador\\n<b>Aficiones:</b> el trance, tatuar a la gente con la aguja del tiempo, la fotografía\\n<b>Le gusta:</b> la música, dibujar círculos perfectos, la arquitectura\\n<b>No le gusta:</b> las prisiones, las personas que llegan tarde, tener la sensación de perder el tiempo\\n<b>Orientación:</b> 9:00",
+            "pt": "\\n\\n\\n\\n\\n\\n(a imagem parece ter sido descolada...)\\n\\n\\n\\n\\n\\n\\n<b>Nome:</b> Certinho, o Relógio\\n<b>Idade:</b> 254.000.000.000 nanossegundos\\n<b>Profissão:</b> embalsamador\\n<b>Hobbies:</b> hipnose, tatuar as pessoas com o ponteiro do relógio, fotografia\\n<b>Adora:</b> música, desenhar círculos perfeitos, arquitetura\\n<b>Odeia:</b> prisões, pessoas atrasadas, ter a impressão de estar perdendo tempo\\n<b>Orientação:</b> 9h"
           }
         }
       ],
       "page_count": 12,
-      "resolved_page_count": 6,
-      "unresolved_page_count": 6,
+      "resolved_page_count": 12,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -15108,10 +14949,10 @@
       "feedback_id": 368,
       "kind": 3,
       "title_by_lang": {
-        "fr": "Condensé de Nécromancie pour les Nuls",
-        "en": "Abridged Necromancy for Ninnies",
-        "es": "Compendio de Nigromancia para dummies",
-        "pt": "Tomo de Necromancia para iniciantes"
+        "fr": "Background 368",
+        "en": "Background 368",
+        "es": "Background 368",
+        "pt": "Background 368"
       },
       "pages": [
         {
@@ -15120,10 +14961,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -15144,10 +14985,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -15188,8 +15029,8 @@
         }
       ],
       "page_count": 6,
-      "resolved_page_count": 4,
-      "unresolved_page_count": 2,
+      "resolved_page_count": 6,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -15544,10 +15385,7 @@
         {
           "ie_id": 126,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -15793,10 +15631,7 @@
         {
           "ie_id": 127,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -15844,10 +15679,7 @@
         {
           "ie_id": 128,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -15883,10 +15715,7 @@
         {
           "ie_id": 129,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -15946,10 +15775,7 @@
         {
           "ie_id": 130,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -16021,10 +15847,7 @@
         {
           "ie_id": 131,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -16312,10 +16135,7 @@
         {
           "ie_id": 133,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -17341,10 +17161,7 @@
         {
           "ie_id": 134,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -17422,10 +17239,7 @@
         {
           "ie_id": 135,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -18103,10 +17917,7 @@
         {
           "ie_id": 136,
           "visual_id": 420,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -18466,10 +18277,7 @@
         {
           "ie_id": 137,
           "visual_id": 83,
-          "chaos": {
-            "Level": 0,
-            "CollectorParamId": 0
-          }
+          "chaos": null
         }
       ]
     },
@@ -18729,10 +18537,10 @@
       "feedback_id": 430,
       "kind": 12,
       "title_by_lang": {
-        "fr": "le soin et la protection des alliés",
-        "en": "healing and protecting allies.",
-        "es": "la cura y la protección de los aliados",
-        "pt": "a cura e a proteção dos aliados"
+        "fr": "Background 430",
+        "en": "Background 430",
+        "es": "Background 430",
+        "pt": "Background 430"
       },
       "pages": [
         {
@@ -18741,10 +18549,10 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         },
         {
@@ -18753,16 +18561,16 @@
           "template": 1,
           "image_id": 0,
           "text_by_lang": {
-            "fr": null,
-            "en": null,
-            "es": null,
-            "pt": null
+            "fr": "<b> </b>",
+            "en": "<b> </b>",
+            "es": "<b> </b>",
+            "pt": "<b> </b>"
           }
         }
       ],
       "page_count": 2,
-      "resolved_page_count": 0,
-      "unresolved_page_count": 2,
+      "resolved_page_count": 2,
+      "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,
       "ie_refs": []
@@ -19063,7 +18871,7 @@
     },
     {
       "feedback_id": 434,
-      "kind": 2,
+      "kind": 6,
       "title_by_lang": {
         "fr": "*Vous lisez les pages de ce journal et vous y apprenez le nom de l'infortuné : Chester Cuivrepot. C'était un chasseur de",
         "en": "*Reading the pages of this journal, you learn the unlucky soul's name: Chester Copperpot. He was a treasure hunter who'd",
@@ -19093,7 +18901,7 @@
     },
     {
       "feedback_id": 435,
-      "kind": 2,
+      "kind": 6,
       "title_by_lang": {
         "fr": "*Vous lisez les pages de ce journal et vous y apprenez le nom de l'infortuné : Chester Cuivrepot. C'était un chasseur de",
         "en": "*Reading the pages of this journal, you learn the unlucky soul's name: Chester Copperpot. He was a treasure hunter who'd",
@@ -19123,7 +18931,7 @@
     },
     {
       "feedback_id": 436,
-      "kind": 2,
+      "kind": 6,
       "title_by_lang": {
         "fr": "*Vous lisez les pages de ce journal et vous y apprenez le nom de l'infortuné : Chester Cuivrepot. C'était un chasseur de",
         "en": "*Reading the pages of this journal, you learn the unlucky soul's name: Chester Copperpot. He was a treasure hunter who'd",
@@ -19153,7 +18961,7 @@
     },
     {
       "feedback_id": 437,
-      "kind": 2,
+      "kind": 6,
       "title_by_lang": {
         "fr": "*Vous lisez les pages de ce journal et vous y apprenez le nom de l'infortuné : Chester Cuivrepot. C'était un chasseur de",
         "en": "*Reading the pages of this journal, you learn the unlucky soul's name: Chester Copperpot. He was a treasure hunter who'd",
@@ -19218,6 +19026,330 @@
       ],
       "page_count": 2,
       "resolved_page_count": 2,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 0,
+      "ie_refs": []
+    },
+    {
+      "feedback_id": 439,
+      "kind": 5,
+      "title_by_lang": {
+        "fr": "espèce rare de fleur",
+        "en": "rare species of flower.",
+        "es": "especie rara de flor",
+        "pt": "espécie rara de flor"
+      },
+      "pages": [
+        {
+          "id": 1271,
+          "order": 0,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "Je venais juste de faire l'acquisition d'une <b>espèce rare de fleur</b>.\\n\\nLes conditions étaient parfaites, mon <b>carré de terre</b> fraîchement labouré.\\n\\nMalheureusement, impossible de remettre la main dessus.\\n\\nC'est probablement l'œuvre d'une de ces <b>plantes maléfiques</b> qui envahissent mes terres.\\n\\nSi d'aventure, vous veniez à mettre la main sur ma <b>graine</b>, pourriez-vous la planter pour moi ?\\n\\n<text align=\"right\">Un paysan dépaysé</text>",
+            "en": "I had just acquired a <b>rare species of flower.</b>\\n\\nThe conditions were perfect, my <b>patch of earth</b> freshly plowed.\\n\\nUnfortunately, there's no way for me to get it back.\\n\\nIt's probably the work of one of those <b>evil plants</b> overrunning my land.\\n\\nIf you happen to get your hands on my <b>seed,</b> could you plant it for me?\\n\\n<text align=\"right\">A frustrated farmer</text>",
+            "es": "Acababa de adquirir una <b>especie rara de flor</b>.\\n\\nLas condiciones eran perfectas, con mi <b>parcela de tierra</b> recién labrada.\\n\\nLamentablemente, imposible volver a encontrarla.\\n\\nProbablemente sea obra de una de esas <b>plantas malignas</b> que invaden mis tierras.\\n\\nSi por casualidad logras encontrar mi <b>semilla</b>, ¿podrías plantarla por mí?\\n\\n<text align=\"right\">Un campesino despistado</text>",
+            "pt": "Eu havia acabado de adquirir uma <b>espécie rara de flor</b>.\\n\\nAs condições eram perfeitas, meu <b>canteiro</b> recém-arado.\\n\\nInfelizmente, não consegui mais encontrá-la.\\n\\nProvavelmente foi obra de uma dessas <b>plantas malignas</b> que invadem minhas terras.\\n\\nSe por acaso você encontrar minha <b>semente</b>, poderia plantá-la por mim?\\n\\n<text align=\"right\">Um camponês deslocado</text>"
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 1,
+      "ie_refs": [
+        {
+          "ie_id": 138,
+          "visual_id": 83,
+          "chaos": null
+        }
+      ]
+    },
+    {
+      "feedback_id": 440,
+      "kind": 5,
+      "title_by_lang": {
+        "fr": "Partagé entre friture, gravure et écriture,",
+        "en": "Intent on creating things to be read,",
+        "es": "Dividido entre fritura, grabado y escritura",
+        "pt": "Dividida entre fritura, gravura e escrita,"
+      },
+      "pages": [
+        {
+          "id": 1272,
+          "order": 0,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "\\n\\n\\n\\n<text align=\"center\">Partagé entre friture, gravure et écriture,\\nUn jeune enfant s'aventura dans la nature.\\nSur une stèle antique découverte par hasard,\\nIl y gravit le début de son histoire.\\n\\nÀ peine eût-il le temps d'y inscrire quelques mots\\nQu'une silhouette menaçante se glissa dans son dos.\\nCette créature immense venue d'une autre époque\\nTransforma la chair du pauvre chérubin en roc.\\n\\nLe géant de pierre ternît l'éclat des pupilles\\nDe l'enfant chétif qu'il souhaitait prendre comme famille.\\nNul ne saurait affirmer avec certitude\\nS'il parvint ainsi à combler sa solitude.</text>",
+            "en": "\\n\\n\\n\\n<text align=\"center\">Intent on creating things to be read,\\nInto the wild a young boy did tread.\\nOn an ancient stele discovered by chance,\\nHe etched the beginnings of his life's circumstance.\\n\\nNo sooner had he scribed a few words of his song\\nThan behind him, a menacing figure crept along.\\nThis massive creature from another epoch\\nTransformed the poor cherub's flesh into rock.\\n\\nThe stone giant had dulled the glimmer within\\nThe eyes of the puny child it wished to be its kin.\\nNone could say with any certitude\\nIf thusly the giant overcame its solitude.</text>",
+            "es": "\\n\\n\\n\\n<text align=\"center\">Dividido entre fritura, grabado y escritura\\nUn joven niño se adentró en la espesura.\\nSobre una estela antigua que por azar halló\\nEl comienzo de su aventura allí grabó.\\n\\nApenas tuvo tiempo de escribir unas palabras\\nCuando una sombra amenazante surgió tras su espalda.\\nAquella enorme criatura venida de otra era\\nConvirtió en roca al pobre niño que allí estuviera.\\n\\nEl gigante de piedra apagó de las pupilas\\nLa luz del frágil niño que quería como familia\\nNadie podría afirmar con total certidumbre\\nSi así logró colmar su eterna pesadumbre.</text>",
+            "pt": "\\n\\n\\n\\n<text align=\"center\">Dividida entre fritura, gravura e escrita,\\nUma jovem criança aventurou-se na natureza.\\nEm uma estela ancestral descoberta por acaso,\\nEla gravou ali o início de sua história.\\n\\nMal teve tempo de inscrever algumas palavras\\nQuando uma silhueta ameaçadora surgiu às suas costas.\\nEssa criatura imensa vinda de outra era\\nTransformou a carne do pobre querubim em rocha.\\n\\nO gigante de pedra apagou o brilho dos olhos\\nDa frágil criança que ele desejava tomar como família.\\nNinguém poderia afirmar com certeza\\nSe assim conseguiu preencher sua solidão.</text>"
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 1,
+      "ie_refs": [
+        {
+          "ie_id": 139,
+          "visual_id": 83,
+          "chaos": null
+        }
+      ]
+    },
+    {
+      "feedback_id": 441,
+      "kind": 5,
+      "title_by_lang": {
+        "fr": "Quel malheur, ma sœur, d'errer d'heurts en heurts à l'heure où mon humeur m'écœure.",
+        "en": "From midnight's tower beyond the bower, be glad, not dour, to count the hours.",
+        "es": "¡Qué desgracia, mi salvadora, vagar de tropiezo en tropiezo a la hora en que mi humor me devora!",
+        "pt": "Que tristeza, irmã, vagar sem hora, de agora em agora, na hora em que meu humor se vai embora."
+      },
+      "pages": [
+        {
+          "id": 1273,
+          "order": 0,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "[#icon 170:center]\\n\\nQuel malheur, ma sœur, d'errer d'heurts en heurts à l'heure où mon humeur m'écœure.\\n\\nQue me manque ta candeur qui effacerait la douleur et l'horreur !\\n\\nHeureusement, un simple mot au transporteur et je m'envole vers la demeure si chère à ton cœur.\\n\\nÀ tout à l'heure. ",
+            "en": "[#icon 170:center]\\n\\nFrom midnight's tower beyond the bower, be glad, not dour, to count the hours.\\n\\nLet night's fiends cower and sourly glower as sun replaces candlepower.\\n\\nEach passing hour for clues we scour as flowers bloom in midday shower.\\n\\nA focused mind with all its power knows when this belltower strikes the hour. ",
+            "es": "[#icon 170:center]\\n\\n¡Qué desgracia, mi salvadora, vagar de tropiezo en tropiezo a la hora en que mi humor me devora!\\n\\n¡Cuánto añora mi alma tu candor, que mejora el dolor y el horror evapora!\\n\\nOjalá parta sin demora hacia la morada protectora de tu corazón, como la onda sonora que se eleva hasta la aurora de todo creadora.\\n\\nNos veremos pronto. Nos veremos ahora. ",
+            "pt": "[#icon 170:center]\\n\\nQue tristeza, irmã, vagar sem hora, de agora em agora, na hora em que meu humor se vai embora.\\n\\nComo me faz falta tua ternura, que apagaria a dor que me devora, me descolora e me apavora!\\n\\nFelizmente, basta uma palavra ao portador e sigo sem demora, rumo à morada tão querida, que meu coração adora, onde aflora, vigora, se ancora, se apura, se escancara e se enamora.\\n\\nNos vemos sem demora. "
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 1,
+      "ie_refs": [
+        {
+          "ie_id": 140,
+          "visual_id": 83,
+          "chaos": null
+        }
+      ]
+    },
+    {
+      "feedback_id": 442,
+      "kind": 2,
+      "title_by_lang": {
+        "fr": "TEST",
+        "en": "TEST",
+        "es": "TEST",
+        "pt": "TESTE"
+      },
+      "pages": [
+        {
+          "id": 1274,
+          "order": 0,
+          "template": 2,
+          "image_id": 162,
+          "text_by_lang": {
+            "fr": "TEST",
+            "en": "TEST",
+            "es": "TEST",
+            "pt": "TESTE"
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 0,
+      "ie_refs": []
+    },
+    {
+      "feedback_id": 443,
+      "kind": 5,
+      "title_by_lang": {
+        "fr": "Oyez, oyez !",
+        "en": "Hear ye, hear ye!",
+        "es": "¡Atención!",
+        "pt": "Alô, alô!"
+      },
+      "pages": [
+        {
+          "id": 1275,
+          "order": 0,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "Oyez, oyez !\\n\\nAventuriers, aventurières, moussaillons, le grand capitaine Encre Noire cherche un équipage valeureux pour partir en quête d'aventure.\\n\\nRendez-vous à Ereboria afin de voguer à la découverte d'une nouvelle île !\\n\\n([#breedName] s'abstenir)",
+            "en": "Hear ye, hear ye!\\n\\nAdventurers and salty sea dogs, the great sea captain Black Ink seeks a valiant crewmember to set sail in search of adventure.\\n\\nGo to Ereboria to leave port in search of a new island!\\n\\n([#breedName]? Don't bother applying.)",
+            "es": "¡Atención!\\n\\nAventureros, aventureras, grumetes: el gran capitán Tinta Negra busca una tripulación luchadora para navegar en busca de aventuras.\\n\\n¡Acude a Ereboria para poner rumbo a una nueva isla!\\n\\n(absténgase cualquier [#breedName])",
+            "pt": "Alô, alô!\\n\\nAventureiros, aventureiras, marujos! O grande capitão Tinta Preta procura uma tripulação corajosa para partir em busca de aventura.\\n\\nVá para Ereboria e zarpe para a descoberta de uma nova ilha!\\n\\n([#breedName] abster-se)"
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 1,
+      "ie_refs": [
+        {
+          "ie_id": 141,
+          "visual_id": 83,
+          "chaos": null
+        }
+      ]
+    },
+    {
+      "feedback_id": 444,
+      "kind": 5,
+      "title_by_lang": {
+        "fr": "Background 444",
+        "en": "Background 444",
+        "es": "Background 444",
+        "pt": "Background 444"
+      },
+      "pages": [
+        {
+          "id": 1276,
+          "order": 0,
+          "template": 2,
+          "image_id": 161,
+          "text_by_lang": {
+            "fr": null,
+            "en": null,
+            "es": null,
+            "pt": null
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 0,
+      "unresolved_page_count": 1,
+      "has_image_only_cover": true,
+      "linked_ie_count": 1,
+      "ie_refs": [
+        {
+          "ie_id": 142,
+          "visual_id": 83,
+          "chaos": null
+        }
+      ]
+    },
+    {
+      "feedback_id": 445,
+      "kind": 2,
+      "title_by_lang": {
+        "fr": "TEST",
+        "en": "TEST",
+        "es": "TEST",
+        "pt": "TESTE"
+      },
+      "pages": [
+        {
+          "id": 1277,
+          "order": 0,
+          "template": 2,
+          "image_id": 163,
+          "text_by_lang": {
+            "fr": "TEST",
+            "en": "TEST",
+            "es": "TEST",
+            "pt": "TESTE"
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 0,
+      "ie_refs": []
+    },
+    {
+      "feedback_id": 447,
+      "kind": 3,
+      "title_by_lang": {
+        "fr": "Au sein même de la Source, autour des coquilles de Dofus, gravitent des êtres minuscules à tête humaine. Ils forment un ",
+        "en": "Within the very waters of the Source, tiny creatures with human faces swim gently around the pieces of Dofus shell. They",
+        "es": "En el mismísimo corazón de la Fuente, alrededor de las cáscaras de dofus, gravitan seres diminutos con cabeza humana. Fo",
+        "pt": "No centro da Fonte, ao redor das cascas de Dofus, gravitam seres minúsculos de rosto humano. Eles formam um balé, ritmad"
+      },
+      "pages": [
+        {
+          "id": 1280,
+          "order": 0,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "Au sein même de la Source, autour des coquilles de Dofus, gravitent des êtres minuscules à tête humaine. Ils forment un ballet, rythmé par les pulsations magiques des coquilles d'œufs.\\n\\nCes petits êtres représentent les Bellaphones dans leur forme originelle.\\n\\nCertains d'entre eux sont parfois choisis par un dragon, ou imprégnés par la magie restant dans les coquilles des Dofus. Ils commencent alors à se transformer. Ils quittent ensuite le groupe et grandissent, grossissent... Ils obtiennent très rapidement une taille adulte, mais doivent malgré tout apprendre à marcher, à parler...",
+            "en": "Within the very waters of the Source, tiny creatures with human faces swim gently around the pieces of Dofus shell. They form a ballet, set to the rhythm of the eggshells' magical pulsing.\\n\\nThese little creatures are Bellaphones in their original form.\\n\\nSome of them are occasionally chosen by a dragon, or imbued with the remaining magic of the pieces of Dofus shell. Then they begin to change. They leave the group and grow taller, stronger... They quickly reach their adult size, but they still have to learn how to walk, how to talk...",
+            "es": "En el mismísimo corazón de la Fuente, alrededor de las cáscaras de dofus, gravitan seres diminutos con cabeza humana. Forman un ballet, marcado por las pulsaciones mágicas de los cascarones de huevo.\\n\\nEstos pequeños seres representan a los belíades en su forma original.\\n\\nEn ocasiones, un dragón elige a algunos de ellos, o quedan impregnados por la magia remanente de las cáscaras de los dofus. Es ahí cuando empiezan a transformarse. Luego, abandonan el grupo y crecen a lo largo y a lo ancho... Muy pronto alcanzan un tamaño adulto mientras deben arreglárselas, a pesar de todo, para aprender a caminar, hablar, etc.",
+            "pt": "No centro da Fonte, ao redor das cascas de Dofus, gravitam seres minúsculos de rosto humano. Eles formam um balé, ritmado pelas pulsações mágicas das cascas dos ovos.\\n\\nEsses serezinhos são os Beléfones em sua forma original.\\n\\nAlguns deles são, por vezes, escolhidos por um dragão, ou imbuídos da magia remanescente nas cascas dos Dofus. Eles começam a se transformar. Logo se afastam do grupo e se desenvolvem, crescem... Muito rapidamente eles chegam a idade adulta, mas ainda precisam aprender a andar, a falar..."
+          }
+        },
+        {
+          "id": 1281,
+          "order": 1,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "À la fin de l'âge des Dofus, lorsqu'Ogrest rassemble les œufs de dragons, de nombreux Bellaphones apparaissent pour le combattre. Cependant, ils ne réussissent pas à vaincre Ogrest et sont abandonnés, perdant les pouvoirs que les Dragons leur avaient conférés.\\n\\nMalheureusement, l'échec des Bellaphones précipiterait aussi leur disparition. Pour les Bellaphones déchus, les Lignées autrefois sources de pouvoir et de connaissance seraient une malédiction.",
+            "en": "At the end of the Dofus Era, when Ogrest collected the dragon eggs, numerous Bellaphones appeared to fight them. Yet they were unable to defeat Ogrest and were abandoned, losing the powers that the dragons had granted them.\\n\\nSadly, the Bellaphones' failure also hastened their disappearance. The Lineages that were once a source of knowledge and power are now a curse for the fallen Bellaphones.",
+            "es": "Al final de la Edad de los Dofus, cuando Ogrest reúne los huevos de dragón, numerosos belíades aparecen para combatirlos. No obstante, no logran vencer a Ogrest y quedan abandonados, por lo que pierden los poderes que los dragones les habían conferido.\\n\\nPor desgracia, el fracaso de los belíades precipitaría también su desaparición. Para los belíades caídos, los linajes, antaño fuentes de poder y de conocimiento, terminarían por convertirse en una maldición.",
+            "pt": "No fim da Era dos Dofus, no momento em que Ogrest juntava os ovos de dragões, inúmeras Beléfones apareceram para combatê-lo. Entretanto, elas não conseguiram derrotar Ogrest e se renderam, perdendo os poderes que os Dragões haviam lhes concedido.\\n\\nInfelizmente, o fracasso das Beléfones antecipou também seu desaparecimento. Para as Beléfones derrotadas, as linhagens que outrora foram fontes de poder e conhecimento seriam uma maldição."
+          }
+        },
+        {
+          "id": 1282,
+          "order": 2,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "Tous les Bellaphones perdraient leurs souvenirs. Certains deviendraient monstrueux, d'autres vaseux... Telle était la volonté des dragons primordiaux, qui ne pardonneraient pas l'échec de leurs hérauts.\\n\\nParmi les Bellaphones restants, une d'entre elles décide d'utiliser les dernières bribes de son pouvoir pour préserver l'histoire de son peuple dans un temple qu'elle fait ensuite léviter dans le ciel.\\n\\nCe serait un endroit où le chaos d'Ogrest ne les atteindrait pas.\\n\\nUn endroit qui emporte un petit souvenir de la Source et des Dofus...",
+            "en": "It's said that all Bellaphones lose their memories. Some turn into monsters, while others grow slimy... Such was the will of the Primordial Dragons, who have never forgiven their heralds' failure.\\n\\nAmong the remaining Bellaphones, one decided to use the last remaining scraps of her power to preserve her people's history in a temple, which she then caused to float high in the sky.\\n\\nShe seemingly chose it as a place where Ogrest's Chaos could not reach them.\\n\\nA place that holds some small memory of the Source and of the Dofus...",
+            "es": "Todos los belíades perdieron sus recuerdos. Algunos se volvieron monstruosos, otros lodosos... Tal era la voluntad de los dragones primordiales, que no perdonaron el fracaso de sus heraldos.\\n\\nEntre los belíades restantes, una en particular decidió utilizar las últimas briznas de su poder para preservar la historia de su pueblo en un templo que puso a levitar en el cielo.\\n\\nSe trata de un lugar donde el Caos de Ogrest no los alcanzaría.\\n\\nUn lugar que representa un pequeño recuerdo de la Fuente y de los dofus...",
+            "pt": "Todos os Beléfones perderam suas memórias. Alguns se tornaram monstruosos, outros viscosos... Tal era a vontade dos dragões primordiais, que não perdoariam o fracasso de seus arautos.\\n\\nDentre as Beléfones restantes, uma delas decide utilizar os últimos fragmentos de seus poderes para preservar a história de seu povo em um templo que ela fez flutuar no céu.\\n\\nÉ um lugar onde o Caos de Ogrest não ousaria atingir.\\n\\nUm lugar que carrega uma pequena lembrança da Fonte e dos Dofus..."
+          }
+        }
+      ],
+      "page_count": 3,
+      "resolved_page_count": 3,
+      "unresolved_page_count": 0,
+      "has_image_only_cover": false,
+      "linked_ie_count": 0,
+      "ie_refs": []
+    },
+    {
+      "feedback_id": 448,
+      "kind": 2,
+      "title_by_lang": {
+        "fr": "\"P'tit makafé et j'reviens\"",
+        "en": "\"Grabbin' a makoffee, be right back\"",
+        "es": "\"Un makafecito y vuelvo\"",
+        "pt": "\"Só um Makafézinho e tô de volta\""
+      },
+      "pages": [
+        {
+          "id": 1286,
+          "order": 0,
+          "template": 1,
+          "image_id": 0,
+          "text_by_lang": {
+            "fr": "\"P'tit makafé et j'reviens\"\\n\\nCes mots ponctuaient toutes les activités du légendaire Yorise, héros au coeur d'or. Son attrait pour les boissons torréfiées n'avait d'égal que son entrain et sa jovialité ; il était une source de réconfort et de courage pour ses compagnons, autant dans les plus grandes épreuves que lors de nuits interminables au coin du feu.\\n\\nDésormais, sa statue veille sur les rues de Bonta et se dresse comme un rappel éternel que nous sommes moins seuls que nous le pensons.",
+            "en": "\"Grabbin' a makoffee, be right back\"\\n\\nThese words punctuate everything that Yorise, the legendary hero with a heart of gold, ever does. His love for roasted-bean beverages was matched only by his enthusiasm and jovial spirit. He was a source of courage and comfort for his companions, whether for great trials of skill or endless nights at the fireside.\\n\\nNow, his statue watches over the streets of Bonta, standing as an eternal reminder that we're not as alone as we might think.",
+            "es": "\"Un makafecito y vuelvo\"\\n\\nEstas palabras puntuaban todas las actividades del legendario Yorise, un héroe con un corazón de oro. Su atracción por las bebidas tostadas solo era comparable a su ánimo y su jovialidad; era una fuente de consuelo y de coraje para sus compañeros, tanto en las mayores pruebas como durante las noches interminables junto al fuego.\\n\\nDesde ahora, su estatua vela las calles de Bonta y se erige como un recordatorio eterno de que estamos menos solos de lo que pensamos.",
+            "pt": "\"Só um Makafézinho e tô de volta\"\\n\\nEsse registro marca tudo o que representa o lendário Yorise, um herói com coração de ouro. Seu interesse por bebidas torradas só se igualava ao seu entusiasmo e à sua alegria. Ele era uma fonte de segurança e coragem para os seus companheiros, tanto nos grandes desafios quanto nas noites intermináveis ao redor da fogueira.\\n\\nAgora, sua estátua zela pelas ruas de Bonta e representa uma lembrança eterna de que não estamos tão sós quanto pensamos estar."
+          }
+        }
+      ],
+      "page_count": 1,
+      "resolved_page_count": 1,
       "unresolved_page_count": 0,
       "has_image_only_cover": false,
       "linked_ie_count": 0,

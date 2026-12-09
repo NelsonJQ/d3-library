@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-04-09T21:43:35.352Z",
+  "generatedAt": "2026-12-09T03:04:33.109Z",
   "sourceRoot": "D:\\Wakfu-src",
   "manifestFile": "data/wakfu/wakfu_asset_manifest.json",
   "outputRoot": "data/wakfu/assets",
   "totals": {
-    "requested": 213,
-    "converted": 211,
+    "requested": 209,
+    "converted": 207,
     "missing": 2,
     "failed": 0,
     "byType": {
       "kindBackground": 12,
-      "pageImage": 112,
-      "textIcon": 89
+      "pageImage": 116,
+      "textIcon": 81
     }
   },
   "converted": [
@@ -515,6 +515,12 @@
     },
     {
       "type": "pageImage",
+      "id": 111,
+      "source": "D:\\Wakfu-src\\gui\\icons\\backgroundDisplay\\111.tga",
+      "output": "data/wakfu/assets/pages/111.png"
+    },
+    {
+      "type": "pageImage",
       "id": 116,
       "source": "D:\\Wakfu-src\\gui\\icons\\backgroundDisplay\\116.tga",
       "output": "data/wakfu/assets/pages/116.png"
@@ -754,6 +760,24 @@
       "output": "data/wakfu/assets/pages/160.png"
     },
     {
+      "type": "pageImage",
+      "id": 161,
+      "source": "D:\\Wakfu-src\\gui\\icons\\backgroundDisplay\\161.tga",
+      "output": "data/wakfu/assets/pages/161.png"
+    },
+    {
+      "type": "pageImage",
+      "id": 162,
+      "source": "D:\\Wakfu-src\\gui\\icons\\backgroundDisplay\\162.tga",
+      "output": "data/wakfu/assets/pages/162.png"
+    },
+    {
+      "type": "pageImage",
+      "id": 163,
+      "source": "D:\\Wakfu-src\\gui\\icons\\backgroundDisplay\\163.tga",
+      "output": "data/wakfu/assets/pages/163.png"
+    },
+    {
       "type": "textIcon",
       "id": 13,
       "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\13.tga",
@@ -806,66 +830,6 @@
       "id": 21,
       "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\21.tga",
       "output": "data/wakfu/assets/icons/21.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 22,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\22.tga",
-      "output": "data/wakfu/assets/icons/22.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 23,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\23.tga",
-      "output": "data/wakfu/assets/icons/23.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 24,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\24.tga",
-      "output": "data/wakfu/assets/icons/24.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 25,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\25.tga",
-      "output": "data/wakfu/assets/icons/25.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 26,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\26.tga",
-      "output": "data/wakfu/assets/icons/26.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 27,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\27.tga",
-      "output": "data/wakfu/assets/icons/27.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 28,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\28.tga",
-      "output": "data/wakfu/assets/icons/28.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 29,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\29.tga",
-      "output": "data/wakfu/assets/icons/29.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 30,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\30.tga",
-      "output": "data/wakfu/assets/icons/30.png"
-    },
-    {
-      "type": "textIcon",
-      "id": 31,
-      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\31.tga",
-      "output": "data/wakfu/assets/icons/31.png"
     },
     {
       "type": "textIcon",
@@ -1256,6 +1220,18 @@
       "id": 167,
       "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\167.tga",
       "output": "data/wakfu/assets/icons/167.png"
+    },
+    {
+      "type": "textIcon",
+      "id": 169,
+      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\169.tga",
+      "output": "data/wakfu/assets/icons/169.png"
+    },
+    {
+      "type": "textIcon",
+      "id": 170,
+      "source": "D:\\Wakfu-src\\gui\\miscellaneous\\text\\170.tga",
+      "output": "data/wakfu/assets/icons/170.png"
     },
     {
       "type": "textIcon",
